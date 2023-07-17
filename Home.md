@@ -43,4 +43,7 @@ Missing
 # Workflow
 Comming Soon
 
+# Component Feeder
+
+ - [Parametric Strip Feeder](https://github.com/PixiePlacer/PixiePlacer/wiki/Marlin-%E2%80%90-Motion-Controller)
 
