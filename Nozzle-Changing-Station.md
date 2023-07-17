@@ -1,1 +1,1 @@
-xx
+The Automatic Nozzle Changer allows the machine to automatically load and unload the different sized nozzles. This eliminates the manual switching of nozzles during a job. The Nozzle Changer was designed for Juki Nozzles.
