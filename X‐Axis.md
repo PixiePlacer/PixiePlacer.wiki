@@ -18,6 +18,8 @@ The X-Axis Mounting Plates connect to the aluminum extrusions and drive and tens
 The mounting plates are connected with the aluminum extrusions and the linear rails are fixed in place. 
 
  1. Pass the belt trough the center of the aluminum extrusion before mounting both mounting plates to the aluminum extrusion.
+Mount the left and right X-Axis mounting plates first to the Y-Axis linear rails. Feed the GT2 Belt through the center of the aluminum extrusion. Then slide the aluminum extrusion from the back into both mounting plates and tighten the bolts.
+
 
 
 
