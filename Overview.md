@@ -13,6 +13,10 @@
 - Automagic Pixiefeeders (In Development)
 - Vacuum sensing capabilities
 
+# Assembly Video
+This Video shows the main steps inorder to build your own PixiePlacer. This video is just to help visualize how parts go together.
+Missing
+
 # Pictures Machines
 ## Machine ISO View
 Missing
