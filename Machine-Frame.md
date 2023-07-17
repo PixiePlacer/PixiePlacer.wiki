@@ -27,6 +27,8 @@ Comming Soon Video
 The Back Panel covers the back of the machine and is a panel, where the internet via rj45 and the power to the machine is connected to.
  8. Front Panel
 
+The front panel holds the Emergency stop button and the vacuum motor power switch to the front aluminum extrusion.
+
 
 
 
