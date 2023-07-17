@@ -4,6 +4,8 @@ The PixiePlacer is a **DIY Pick and Place Machine** for SMD Components based aro
 
 I wanted to create this Wiki, so that **all information** for this machine is **in one place** and not scattered everywhere.
 
+Something look wrong? Please [let me know](https://github.com/PixiePlacer/PixiePlacer/issues/new)!
+
 ## Why the name PixiePlacer? 
 The name “PixiePlacer” is a mashup from one of my favorite Youtubers AvE (Arduino vs Evil). “Pixies” are excited electrons that want to start dancing. And since it is a machine for PCB manufacturing I found it very suitable.
 
