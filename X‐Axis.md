@@ -15,7 +15,7 @@ The X-Axis Mounting Plates connect to the aluminum extrusions and drive and tens
 
 # X-Axis Cable Chain
 
-# Y-Axis Assembly
+# X-Axis Assembly
 The mounting plates are connected with the aluminum extrusions and the linear rails are fixed in place. 
 
  1. Pass the belt trough the center of the aluminum extrusion before mounting both mounting plates to the aluminum extrusion.
