@@ -11,6 +11,10 @@ A cheap and widely available 8mm white led strip is used, which is wrapped aroun
 # Nozzle Changing Station
 The Automatic Nozzle Changer allows the machine to automatically load and unload the different sized nozzles. This eliminates the manual switching of nozzles during a job. The Nozzle Changer was designed for Juki Nozzles.
 
+# PCB Holder
+To keep the pcb from moving while working on it the pcb mounts hold it in place. The pcb mount square is used as a ridgid zero point for the pcb, so it can be clamped repetelty.
+Two 8x3mm round magnets are pressed into the bottom of the 3d print. A hole at the top allows you to press the magnets out again in order to reuse them when the mount is not needed anymore.
+
 
 
 > Well done! The **Up-Facing-Camera* is now **complete**!
