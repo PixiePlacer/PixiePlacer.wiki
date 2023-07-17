@@ -1,6 +1,6 @@
 # Introduction
 Welcome OpenPnP Community to the **PixiePlacer Wiki**!
-The PixiePlacer is a **DIY Pick and Place Machine** for SMD Components based around the amazing software **OpenPnP**. A big shout out to the developers of OpenPnP that keep constantly improving the software.
+The PixiePlacer is a **DIY Pick and Place Machine** for SMD Components based around the amazing software **OpenPnP**. The machine is designed to be low cost and suited towards mid-scale manufacturing. A big shout out to the developers of OpenPnP that keep constantly improving the software.
 
 I wanted to create this Wiki, so that **all information** for this machine is **in one place** and not scattered everywhere.
 
