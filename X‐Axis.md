@@ -1,5 +1,6 @@
 
-> :hourglass: 15 minutes | [:arrow_left:Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis) 
+> :hourglass: 15 minutes
+> [:arrow_left:Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis) 
 
 # X-Axis Left Mounting Plate
 The X-Axis Mounting Plates connect to the aluminum extrusions and drive and tension the GT2 belt.
