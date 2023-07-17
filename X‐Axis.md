@@ -1,6 +1,6 @@
-> :arrow_left:[Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
+> [:arrow_left:Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
 
- :hourglass: Assembly time 15 minutes
+ :hourglass: 15 minutes
 
 
 # X-Axis Left Mounting Plate
@@ -23,4 +23,4 @@ The mounting plates are connected with the aluminum extrusions and the linear ra
 
 
 Well done! The **X-Axis** is now **complete**!
-> :arrow_right: [Z-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Z%E2%80%90Axis)
+> [:arrow_right: Z-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Z%E2%80%90Axis)
