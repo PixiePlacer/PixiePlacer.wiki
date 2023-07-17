@@ -1,5 +1,6 @@
-{.is-info}
-> :hourglass: 20 minutes | [:arrow_left:X-Axis](/Assembly/X-Axis)
+
+> :hourglass: 25 minutes | [:arrow_left:X-Axis]https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis) 
+
 
 The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis can be **at first a bit overwhelming**, but I will break it down **step by step**.
 
@@ -27,12 +28,7 @@ A beam splitter consists of a glas, that in my case reflects 50% of the light an
 First mount the camera to the 3d printed mount and cut the beam splitter glas to size and clamp it in place. The light reflector can be glued in place and the led power wires routed through the traces in the 3d printed mount. Thermal paste is added to the backside of the led and clapped onto the Z-Axis Mounting Plate by screwing in the M5 bolts. The camera and led wires can be zipped tied to the mount at the provided slots.
 
 
-> Well done! The **Down-Facing-Camera** is now **complete**!
-{.is-success}
-{.links-list}
-- [Next > *X-Axis Assembly*](/Assembly/X-Axis/X-Axis-Assembly)
-{.links-list}
 
+Well done! The **Z-Axis** is now **complete**!
 
-
-> Well done! The **Z-Axis** is now **complete**!
+> :arrow_right: [Accessories](https://github.com/PixiePlacer/PixiePlacer/wiki/Accessories)
