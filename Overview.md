@@ -30,7 +30,7 @@ Missing
 I am always open for feedback or any kind of suggestions and would like to discuss with you, because this is how we can develop the OpenPnP community further.
 
 # Help
-If you find that there’s something unclear in this documentation, please submit a [ticket](https://github.com/PixiePlacer/PixiePlacer/issues) on Github about it! Select the “Index Documentation Issue” template. We’re trying to make this as clear and understandable as possible, so every issue you tag helps us make it better for everyone else.
+If you find that there’s something unclear in this documentation, please submit a [ticket](https://github.com/PixiePlacer/PixiePlacer/issues/new) on Github about it! Select the “Index Documentation Issue” template. We’re trying to make this as clear and understandable as possible, so every issue you tag helps us make it better for everyone else.
 
 # Licenses and Disclaimer
 I have decided to license the project as a CC-BY and I encourage you all to modify the models, documents and code as you like under one premise, that if you are manufacturing this machine or a close derivative, please put the name PixiePlacer clearly visible on the product or the part.
