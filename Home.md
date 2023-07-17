@@ -17,3 +17,28 @@ Missing
 
 # Video Machine
 Missing
+
+
+# Bill of Materials | BOM
+ - [Bill of Materials](https://github.com/PixiePlacer/PixiePlacer/wiki/Bill-of-Materials)
+ 
+# Hardware
+ - [Machine Frame](https://github.com/PixiePlacer/PixiePlacer/wiki/Machine-Frame)
+ - [Y‐Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
+ - [X‐Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
+ - [Z‐Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Z%E2%80%90Axis)
+ - [Accessories](https://github.com/PixiePlacer/PixiePlacer/wiki/Accessories)
+
+# Electronics
+ - Wiring Diagram
+ - Pneuamtic Diagram
+
+# Software
+
+ - [Marlin ‐ Motion Controller](https://github.com/PixiePlacer/PixiePlacer/wiki/Marlin-%E2%80%90-Motion-Controller)
+ - [OpenPnP](https://github.com/PixiePlacer/PixiePlacer/wiki/OpenPnP)
+
+# Workflow
+Comming Soon
+
+
