@@ -1,6 +1,6 @@
 
-> [:arrow_left:X-Axis]https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
->  :hourglass: 25 minutes
+> :arrow_left: [X-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
+> :hourglass: 25 minutes
 
 
 The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis can be **at first a bit overwhelming**, but I will break it down **step by step**.
