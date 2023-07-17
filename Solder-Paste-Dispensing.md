@@ -1,0 +1,8 @@
+The Solder Paste Dispenser allows the machine to automatically dispense solder paste onto the pads of the pcb. This enables the accurate and repeated dispensing of solder paste onto prototype boards when the solder paste stencil was not ordered for the pcb.
+The Dispenser is mounted to the left Z head and therefore moves up and down when the Z axis is moved. The solder paste is squeezed out of the syringe by air pressure. The syringe and dispensing nozzles are standard parts that can be easily purchased.
+
+The solder paste dispenser does not interfere with the existing nozzles. When not in use the dispensing nozzle is removed and both pick and place nozzles can be used without a problem. When you constantly want to change between solder dispensing and pick and place tasks I would recommend not using the left head for pick and place tasks. The solder dispensing is then done with the left head and the pick and place tasks with the right.
+
+Since the dispensing nozzles have different lengths and are not always screwed into the Solder Dispenser by the same amount I have added a Z-Probe to the Nozzle Changer which determines the nozzle height at the start of the dispensing process. The dispensing nozzle is also cleaned before each operation by automatically running it through the head of a toothbrush, which cleanes of any dripping solder paste.
+
+The air pressure to the solder paste dispenser is regulated by an air pressure regulator (d0a8dd19-3005-4276-8582-54176603ec72) mounted to the back of the machine, which is connected to a 2 position 3 ways solenoid valve, that is controlled by the machine controller.
