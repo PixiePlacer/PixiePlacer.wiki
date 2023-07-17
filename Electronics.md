@@ -1,6 +1,3 @@
-{.is-info}
-> :hourglass: 60 minutes | [:arrow_left:Build Plate Assembly](/Assembly) 
-{.is-info}
 
 # Wiring diagram
 
@@ -8,30 +5,28 @@
 
 # Motion Controller Pinout
 
-# Wiring diagram
 
-|Part Name|Board Function|Pin Number|   |   |
+|Part Name|Pin Number|   | Wiring| Info| 
 |---|---|---|---|---|
-|Down-Facing-LED|Probe	|   |   |   |
-|Up-Facing-LED					|   |   |   |   |
-|R Valve Nozzle					|   |   |   |   |
+|L Valve Nozzle					|   |   |  Connected to Relay Module |Step Down Converter set to 8.9V|
+|R Valve Nozzle					|   |   |  Connected to Relay Module | Step Down Converter set to 8.9V|
+|Down-Facing-LED|Probe	|   |   |  Connected to Relay Module |Step Down Converter set to 8.9V|
+|Up-Facing-LED					|   |   |  Connected to Relay Module |  Step Down Converter set to 8.9V|
 |Vacuum Pump						|   |   |   |   |
-|Power Automagic PixieFeeder Controller|   |   |   |   |
+|Power Feeder Controller|   |   |   |  Step Down Converter set to 5V |
 |L Vac Sense Module|   |   |   |   |
 |R Vac Sense Module|   |   |   |   |
-|Valve Solder Dispenser|   |   |   |   |
-|Z-Probe Solder Dispenser|   |   |   |   |
-|X Limit Switch|   |   |   |   |
-|Y Limit Switch|   |   |   |   |
+|Valve Solder Dispenser|   |   |   |   
 |Z Limit Switch|   |   |   |   |
-|X Motor|   |   |   |   |
-|Y 1.Motor|   |   |   |   |
-|Y 2.Motor|   |   |   |   |
-|Z Motor|   |   |   |   |
-||   |   |   |   |
+|X Motor| X Motor  |   |   |   |
+|Y Motor|  Y Motor |   |   |   |
+|Z Motor|  Z Motor |   |   |   |
+|E0 Motor|  E0 Motor |   |   |   |
+|E1 Motor|  E1 Motor |   |   |   |
 
 
-# Wireing
+
+# Wiring
 > I would suggest using shielded and drag chain compatible wire.
 {.is-danger}
 
@@ -48,14 +43,9 @@ Some wire crimping has to be done in order to connect all the components to the 
 # Pneumatic diagram
 The plumbing is done according to the plumbing diagram:
 
-> Lines as short as possible, not to thin, dwell time short
-{.is-warning}
+> Pneumatic tubes should be as short as possible and not to thin inorder
+dwell time short
 
 
-
-> Well done! The **Electronics** are now **complete**!
-{.is-success}
-{.links-list}
-- [Next > *X-Axis Assembly*](/Assembly/X-Axis/X-Axis-Assembly)
-{.links-list}
+ Well done! The **Electronics** are now **complete**!
 
