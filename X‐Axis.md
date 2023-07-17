@@ -1,6 +1,6 @@
 > :arrow_left:[Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
 
- :hourglass: assembly time 15 minutes
+ :hourglass: Assembly time 15 minutes
 
 
 # X-Axis Left Mounting Plate
