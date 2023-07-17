@@ -1,5 +1,5 @@
 
-> :hourglass: Assembly time: 20 minutes
+ :hourglass: Assembly time: 40 minutes
 
 The frame is based on the amazing work of [Anthony](https://hackaday.io/project/9319-diy-pick-and-place) and [Erich Styger](https://mcuoneclipse.com/2018/06/26/building-a-diy-smt-pickplace-machine-with-openpnp). It is constructed out of 2040 and 4040 aluminum extrusions and is plenty strong for its application. I can recommend this design to anyone, because of its simplicity and the good access to all parts of the machine. I would recommend **buying the aluminum extrusions already cut to size**, since this is only marginally more expensive and the cut results are much better than doing it with an angle grinder or a hacksaw yourself.
 
@@ -32,5 +32,5 @@ The Back Panel covers the back of the machine and is a panel, where the internet
 
 Well done! The **Machine Frame** is now **complete**!
 
-> :arrow_right: [Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
+> [:arrow_right: Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
 
