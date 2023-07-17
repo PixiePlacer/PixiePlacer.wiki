@@ -32,5 +32,5 @@ The Back Panel covers the back of the machine and is a panel, where the internet
 
 Well done! The **Machine Frame** is now **complete**!
 
-> :arrow_right: Y-Axis
+> :arrow_right: [Y-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Y%E2%80%90Axis)
 
