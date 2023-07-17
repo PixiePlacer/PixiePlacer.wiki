@@ -6,7 +6,6 @@
 # X-Axis Left Mounting Plate
 The X-Axis Mounting Plates connect to the aluminum extrusions and drive and tension the GT2 belt.
 
-## Step 1
 
 # X-Axis Right Mounting Plate
 The X-Axis Mounting Plates connect to the aluminum extrusions and drive and tension the GT2 belt.
