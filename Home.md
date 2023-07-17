@@ -31,7 +31,8 @@ Missing
  - [Z‐Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/Z%E2%80%90Axis)
  - Accessories
 	- [PCB Holder](https://github.com/PixiePlacer/PixiePlacer/wiki/PCB-Holder)
-	- [Up‐Facing‐Camera](https://github.com/PixiePlacer/PixiePlacer/wiki/Up%E2%80%90Facing%E2%80%90Camera)
+	- [Down Facing Camera](https://github.com/PixiePlacer/PixiePlacer/wiki/Down-Facing-Camera)
+	- [Up Facing Camera](https://github.com/PixiePlacer/PixiePlacer/wiki/Up-Facing-Camera)
 	- [Nozzle Changing Station](https://github.com/PixiePlacer/PixiePlacer/wiki/Nozzle-Changing-Station)
 	- [Solderpaste Dispensing](https://github.com/PixiePlacer/PixiePlacer/wiki/Solderpaste-Dispensing)
 
