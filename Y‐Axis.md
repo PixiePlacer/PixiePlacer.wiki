@@ -1,6 +1,7 @@
 
-> :hourglass: 12 minutes | [:arrow_left:Machine Frame](https://github.com/PixiePlacer/PixiePlacer/wiki/Machine-Frame) 
+> [:arrow_left:Machine Frame](https://github.com/PixiePlacer/PixiePlacer/wiki/Machine-Frame) 
 
+ :hourglass: 25 minutes
 # Tension Slider
 
  1. The Tension Slider tensions the belt on the X-Axis and Y-Axis. In total three are needed in the machine. The M5 Screw is pressed into the `Star_Knob_Base` and the `Star_Knob_Cover` glued on inorder to encapsulate the screw.
@@ -27,4 +28,4 @@ The Y-Axis Mounting Plates connect to the aluminum extrusions and drive and tens
  2. Pass the belt trough the center of the aluminum extrusion before mounting both mounting plates to the aluminum extrusion.
 
 Well done! The **Y-Axis** is now **complete**!
-> :arrow_right: [X-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
+> [:arrow_right: X-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
