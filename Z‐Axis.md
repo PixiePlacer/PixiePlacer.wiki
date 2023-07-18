@@ -7,7 +7,14 @@
 
 The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis can be **at first a bit overwhelming**, but I will break it down **step by step**.
 
-![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/1.png)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/2.png)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/3.png)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/4.JPEG)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/5.JPEG)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/6.JPEG)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/7.JPEG)![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/8.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/1.png)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/2.png)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/3.png)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/4.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/5.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/6.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/7.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/8.JPEG)
 
  1. Mount the Linear Rails to the `Mounting Plate`with M3 screws.
  2. Attach a Idler to the Z-Axis Motor
