@@ -15,18 +15,16 @@ Comming Soon Video
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/1.png)
  2. Add the Bed Support Alu Extrusion.
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/2.png)
- 3. Add the Y-Axis Extrusion
+ 3. Add the Y-Axis Extrusion and Linar Rails
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/3.png)
- 4. Add the Y-Axis Linar Rails
+ 4. Cut the Machine Bed to size and mount it to the machine.
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/4.png)
- 5. Cut the Machine Bed to size and mount it to the machine.
+ 5. Bolt the Bottom Mounting Plate to the underside of the machine.
 
- 6. Bolt the Bottom Mounting Plate to the underside of the machine.
-
- 7. Back Panel
+ 6. Back Panel
 The Back Panel covers the back of the machine and is a panel, where the internet via rj45 and the power to the machine is connected to.
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/Back%20Panel/2.png)
- 8. Front Panel
+ 7. Front Panel
 
 The front panel holds the Emergency stop button and the vacuum motor power switch to the front aluminum extrusion.
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/Front%20Panel/2.png)
