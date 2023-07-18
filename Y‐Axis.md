@@ -32,5 +32,7 @@ Pass the belt trough the center of the aluminum extrusion before mounting both m
  2. Insert the `Tension_Slider`and feed the Belt around the Idler.
  3. Mount the `Y-Axis_Front_Mounting_Plate` to the Alumnium extrusion with M5 screws.
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/5.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/6.JPEG)
+
 Well done! The **Y-Axis** is now **complete**!
 > [:arrow_right: X-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
