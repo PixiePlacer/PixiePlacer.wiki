@@ -10,6 +10,7 @@
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/1.png)
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/2.png)
+
 Pass the belt trough the center of the aluminum extrusion before mounting both mounting plates to the aluminum extrusion.
 
 # Y-Axis Left Back Mounting Plate
