@@ -33,9 +33,9 @@ The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis 
  
  ## Down Facing Camera
  Sperate Scection [Here](https://github.com/PixiePlacer/PixiePlacer/wiki/Down-Facing-Camera) 
+
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/9.JPEG)
 
-ount the Nozzle Adapter to the Motor and the pneumatic coupler and bolt the motor to its supporting bracket.
 
 Well done! The **Z-Axis** is now **complete**!
 
