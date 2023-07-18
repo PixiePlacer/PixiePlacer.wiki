@@ -51,4 +51,5 @@ Comming Soon
 # Component Feeder
 
  - [Parametric Strip Feeder](https://github.com/PixiePlacer/PixiePlacer/wiki/Parametric-Strip-Feeder)
+ - Automagic PixieFeeder (In Development) 
 
