@@ -17,7 +17,7 @@ Pass the belt trough the center of the aluminum extrusion before mounting both m
  2. Insert the Belt and attach the Idler to the 8mm shaft.
  3. Insert a M5 screw and feed the Belt around the Idler and secure the screw with a nut.
  4. Mount the `Y-Axis_Left_Back_Mounting_Plate` to the Alumnium extrusion with M5 screws.
- ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/3.png)
+ ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/3.JPEG)
  
 # Y-Axis Right Back Mounting Plate
  1. Connect the Pulley to the Motor shaft.
@@ -25,11 +25,11 @@ Pass the belt trough the center of the aluminum extrusion before mounting both m
  3. Insert the Belt and attach the Idler with a M5 screw and nut.
  4. Mount the `Y-Axis_Right_Back_Mounting_Plate` to the Alumnium extrusion with M5 screws.
  5. Connect the Motor Shaft and long 8mm schaft together with a coupler. 
-![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/4.png)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/4.JPEG)
 # Y-Axis Front Mounting Plates
  1. Insert the Belt and attach the Idler with a M5 screw and nut.
  2. Insert the `Tension_Slider`and feed the Belt around the Idler.
  3. Mount the `Y-Axis_Front_Mounting_Plate` to the Alumnium extrusion with M5 screws.
-![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/5.png)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/5.JPEG)
 Well done! The **Y-Axis** is now **complete**!
 > [:arrow_right: X-Axis](https://github.com/PixiePlacer/PixiePlacer/wiki/X%E2%80%90Axis)
