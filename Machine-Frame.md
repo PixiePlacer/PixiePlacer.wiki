@@ -24,6 +24,7 @@ Comming Soon Video
  6. Back Panel
 
 The Back Panel covers the back of the machine and is a panel, where the internet via rj45 and the power to the machine is connected to.
+
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/Back%20Panel/2.png)
 
  7. Front Panel
