@@ -39,4 +39,4 @@ The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis 
 
 Well done! The **Z-Axis** is now **complete**!
 
-> [:arrow_right: Accessories](https://github.com/PixiePlacer/PixiePlacer/wiki/Accessories)
+> [:arrow_right: Home](https://github.com/PixiePlacer/PixiePlacer/wiki)
