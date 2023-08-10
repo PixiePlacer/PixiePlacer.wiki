@@ -13,9 +13,12 @@ The name “PixiePlacer” is a mashup from one of my favorite Youtubers AvE (Ar
 **I love opensource** and this is my contribution to the OpenPnP community to give back and motivate others to start building their own Pick and Place!
 **So sit back and enjoy the Wiki.**
 
-# GIF Rotating Machine
+# PixiePlacer Machine
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/PixiePlacer_Start.gif)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/1.JPEG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/1.PNG)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/0.PNG)
 
 # Video Machine
 Comming Soon
