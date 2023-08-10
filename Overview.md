@@ -1,3 +1,4 @@
+
 # Key Technical Infos
 - Machine Size: 		834x600mm
 - Machine Bed Size: 724x600mm
@@ -15,21 +16,28 @@
 
 # Assembly Video
 This Video shows the main steps inorder to build your own PixiePlacer. This video is just to help visualize how parts go together.
-Missing
+Comming Soon
 
 # Pictures Machines
 ## Machine ISO View
-Missing
+
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/0.png)
+
 ## Machine TOP View
-Missing
+
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/9.png)
 ## Machine Front View
-Missing
+
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/5.png)
 ## Machine Back View
-Missing
+
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/7.png)
 ## Machine Left View
-Missing
+
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/8.png)
 ## Machine Right View
 
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/6.png)
 # Contribution
 I am always open for feedback or any kind of suggestions and would like to discuss with you, because this is how we can develop the OpenPnP community further.
 
