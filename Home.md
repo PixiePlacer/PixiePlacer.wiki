@@ -14,7 +14,7 @@ The name “PixiePlacer” is a mashup from one of my favorite Youtubers AvE (Ar
 **So sit back and enjoy the Wiki.**
 
 # GIF Rotating Machine
-![enter image description here](Hardware/0.%20PixiePlacer%20Machine/PixiePlacer_Start.gif)
+![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/PixiePlacer_Start.gif)
 
 # Video Machine
 Comming Soon
