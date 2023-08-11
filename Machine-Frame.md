@@ -31,6 +31,7 @@ The `Back_Panel_Cover` covers the back of the machine. Power via the `Power_Sock
  7. Front Panel
 
 The `Front_Panel` holds the `Emergency_Stop_Button`, `PC_Button` and the `VAC_Pump_Switch` to the front aluminum extrusion.
+
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/1.%20Machine%20Frame/Pictures%20and%20Videos/Front%20Panel/2.png)
 
 Well done! The **Machine Frame** is now **complete**!
