@@ -1,12 +1,14 @@
 
 
+
 > [:arrow_left:Machine Frame](https://github.com/PixiePlacer/PixiePlacer/wiki/Machine-Frame) 
 
  :hourglass: 25 minutes
 # Tension Slider
 
- 1. The Tension Slider tensions the belt on the X-Axis and Y-Axis. In total **three** are needed in the machine. The M5 Screw is pressed into the `Star_Knob_Base` and the `Star_Knob_Cover` glued on inorder to encapsulate the screw.
- 2. A M5 nut is dropped into the `Tension_Slider`
+ 1. The `Tension_Slider` tensions the belt on the X-Axis and Y-Axis. In total **three** are needed in the machine. The `Hex_Screw_M5x35mm` is pressed into the `Star_Knob_Base` and the `Star_Knob_Cover` glued on inorder to encapsulate the screw.
+ 2. A `M5_Nut` is dropped into the `Tension_Slider`.
+ 3. The `Socket_Cap_Screw_M5x45mm` is pushed trough the hole of the `Tension_Slider` and the `GT2_Idler_20T_5B_6mm` and secured with a  `M5_Nut`.
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/1.png)
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/2.%20Y-Axis/Pictures%20and%20Videos/2.png)
