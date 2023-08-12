@@ -19,7 +19,8 @@ The name “PixiePlacer” is a mashup from one of my favorite Youtubers AvE (Ar
 
 [![PixiePlacer](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/YouTube_Thumbnail.png 'PixiePlacer')](https://www.youtube.com/@pixieplacer)
 
-
+<video autoplay loop muted src="https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/PixiePlacer_Start.MOV">
+</video>
 
 
 ***
