@@ -8,7 +8,8 @@ I wanted to create this Wiki, so that **all information** for this machine is **
 Something look wrong? Please [let me know](https://github.com/PixiePlacer/PixiePlacer/issues/new)!
 
 ## Why the name PixiePlacer? 
-The name “PixiePlacer” is a mashup from one of my favorite Youtubers AvE (Arduino vs Evil). “Pixies” are excited electrons that want to start dancing. And since it is a machine for PCB manufacturing I found it very suitable.
+The name “PixiePlacer” is a mashup from one of my favorite Youtubers [AvE](https://www.youtube.com/@arduinoversusevil2025) (Arduino vs Evil). “Pixies” are excited electrons that want to start dancing. And since it is a machine for PCB manufacturing I found it very suitable.
+
 
 **I love opensource** and this is my contribution to the OpenPnP community to give back and motivate others to start building their own Pick and Place!
 **So sit back and enjoy the Wiki.**
