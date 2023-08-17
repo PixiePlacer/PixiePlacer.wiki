@@ -5,8 +5,6 @@
 
 [![PixiePlacer](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/YouTube_Machine_Frame_Thumbnail.PNG 'PixiePlacer')](https://youtu.be/ilU4TbQ1uW8)
 
-![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/YouTube_Machine_Frame_Thumbnail.PNG)
-
 The frame is based on the amazing work of [Anthony](https://hackaday.io/project/9319-diy-pick-and-place) and [Erich Styger](https://mcuoneclipse.com/2018/06/26/building-a-diy-smt-pickplace-machine-with-openpnp). It is constructed out of 2040 and 4040 aluminum extrusions and is plenty strong for its application. I can recommend this design to anyone, because of its simplicity and the good access to all parts of the machine. I would recommend **buying the aluminum extrusions already cut to size**, since this is only marginally more expensive and the cut results are much better than doing it with an angle grinder or a hacksaw yourself.
 
 > It is best to open the CAD step file first when assembling a part, because it will allow you to look at the model from all sides and zoom in inorder to get a detailed look.
