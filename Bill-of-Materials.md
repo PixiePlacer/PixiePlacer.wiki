@@ -77,6 +77,7 @@ Step down modules are used inorder to step down the 24V to the desired voltage f
 ## Vacuum Pump
 A `VAC_Pump_Switch` is connected in between the supply voltage and the vacuum pump inorder to override and turn the pump off when not in use. The Vacuum Pump is mounted under the machine bed in a sound dampening enclosure inorder to reduce the noise level. A temperature gauge is connected to the motor inorder to display the temperature to the front of the machine. I haven’t had any overheating issues, but I like to monitor the motor temperature. The Vacuum Pump is a 12V Pump.
 A flyback diode (Vishay BYV27-200-TAP) should be connected to the leads of the motor in order to prevent a rush of current to flow back into the motion controller.
+
 ![enter image description here](https://i.stack.imgur.com/lpcMU.png)
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20%28BOM%29/Parts/6.%20Electronics/Vacuum_Pump.png)
