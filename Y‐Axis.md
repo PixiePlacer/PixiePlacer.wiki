@@ -5,6 +5,8 @@
 
  :hourglass: 25 minutes
 
+[![PixiePlacer](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/0.%20PixiePlacer%20Machine/YouTube_Y-Axis_Thumbnail.PNG 'PixiePlacer')](https://youtu.be/StzaezD6ANE)
+
 # Tension Slider
 
  1. The `Tension_Slider` tensions the belt on the X-Axis and Y-Axis. In total **three** are needed in the machine. The `Hex_Screw_M5x35mm` is pressed into the `Star_Knob_Base` and the `Star_Knob_Cover` glued on inorder to encapsulate the screw.
