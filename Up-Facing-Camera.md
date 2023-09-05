@@ -4,6 +4,6 @@ The main invention or idea of this part is in the lighting. I have previously tr
 
 A cheap and widely available 8mm white led strip is used, which is wrapped around the 3d printed part. The led strip does not get damaged when wrapping it around the cone, although I would not recommend doing it all day long. The ends of the led strip exit the 3d printed part at the bottom.
 
-![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Up-Camera/3.JPEG)
 ![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Up-Camera/4.JPEG)
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Up-Camera/3.JPEG)
 ![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Up-Camera/1.JPEG)
