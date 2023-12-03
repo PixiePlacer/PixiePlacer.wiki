@@ -19,7 +19,7 @@ Video: [Link](https://youtu.be/CSnczX6VJ7M?si=gnVSPTxn2XnEeBnW&t=102)
 
 This is where all the communication to the main controller and feeder controller is set up.
 ## Axes Setup
-Follow this Article: [Axis Setup](https://github.com/openpnp/openpnp/wiki/Machine-Axes)
+Follow this Article: [Axes Setup](https://github.com/openpnp/openpnp/wiki/Machine-Axes)
 
 ## Heads Setup
 ### Nozzle Setup
