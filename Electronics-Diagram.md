@@ -1,1 +1,1 @@
-![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Electronics/PixiePlacer_Wiring_Diagramm.PNG)
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Electronics/PixiePlacer_Pneuamtic_Diagramm.jpg)
