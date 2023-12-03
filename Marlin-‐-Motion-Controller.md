@@ -33,4 +33,13 @@ M502:       		 Report EEPROM settings
 
 G94:           		 Set XYZ Offset
 
+# Motor Driver Setup
+The Motor Driver have to be set up according to the Change Log described in the _Marlin Setup_. I am using TMC5160 Drivers for the X-,Y- and Z-Axis and TMC2208 drivers for the Rotation Axis A and B. When setting up the Motor Drivers I highly reccommend watching [this](https://www.youtube.com/watch?v=dOJbSrWVu_Q) video from Teaching Tech which explanins the setup nicely.
+See picture down below for the setup of the Jumper Pins on the Motion Contoller Board and the extra wire that has to be soldered onto the Driver and the Pin that has to be broken off.
+
+
+# Sensorless Homing
+I am using Sensorless Homing for the X- and Y-Axis. The Motor Driver TMC5160 supports this feature. The machine bumps into the sides of the machine and the Motor Driver can sens this. No additional limit switches are needed. The Threshhold for the Bump Sensitivity is set up with the follwing commmand [M914 - TMC Bump Sensitivity](https://marlinfw.org/docs/gcode/M914.html).
+
+
 
