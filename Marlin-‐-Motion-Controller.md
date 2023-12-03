@@ -1,5 +1,5 @@
 The motion controller for the pixie placer runs a software called “Marlin ''. Marlin was actually created to be a 3d printing software, but it can be easily changed in order to use it for a pick and place machine. I would highly recommend for everyone to download the newest malin firmware and do all the changes themselves, since it has to be configured to your individual machine.
-Therefore I would recommend downloading the free software called VSCode inorder to make the changes in the setup file for marlin. After having installed VSCode the extension “PlatformIO” has to be downloaded as well, see xxx for an installation guide.
+Therefore I would recommend downloading the free software called VSCode inorder to make the changes in the setup file for marlin. After having installed VSCode the extension “PlatformIO” has to be downloaded as well, see [this video](https://www.youtube.com/watch?v=nICJinTdYp8) for an installation guide.
 
 > It is VERY important to save the Marlin file on your pc in a directory not in too many folders. What I mean with this Is that marlin resendes an error when the file is saved in a folder with **special characters** and in order to avoid this mistake I would recommend saving the folder in the Default “Documents' ' Folder on Windows just to avoid this mistake.
 {.is-warning}
