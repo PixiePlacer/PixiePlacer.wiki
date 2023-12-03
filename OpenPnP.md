@@ -1,11 +1,11 @@
 
 # How do I start setting up my machine?
-First make yourself firmiliar with OpenPnP by reading through [this](https://github.com/openpnp/openpnp/wiki/Quick-Start) document and watching [this video](https://www.youtube.com/watch?v=Z-IPA3rhdks) by Opulo.
+First make yourself familiar with OpenPnP by reading through [this](https://github.com/openpnp/openpnp/wiki/Quick-Start) document and watching [this video](https://www.youtube.com/watch?v=Z-IPA3rhdks) by Opulo.
 
-It is important that before starting to set up openpnp that your machine can move with just G-Code Commands. To make it simpler to understand: OpenPnP is a software that sends G-Code Commands to your Motion Controller and combines them with the Input of the Camera. Therefore it is important that your machine can already move, home and acutate the Lights, LEDs and Valves just by sending G-Code Commands. **Only if this is given I would recommend to move to the OpenPnP Setup.**
+It is important that before starting to set up openpnp that your machine can move with just G-Code Commands. To make it simpler to understand: OpenPnP is a software that sends G-Code Commands to your Motion Controller and combines them with the Input of the Camera. Therefore it is important that your machine can already move, home and accurate the Lights, LEDs and Valves just by sending G-Code Commands. **Only if this is given I would recommend moving to the OpenPnP Setup.**
 
 # Machine Setup
-At the Menu Tab `Machine Setup` I probalby spent about 5 days at understanding and modifying all the parameters in order to function as I wanted. That's why I want to make it easier for you to understand :)
+At the Menu Tab `Machine Setup` I probably spent about 5 days understanding and modifying all the parameters in order to function as I wanted. That's why I want to make it easier for you to understand :)
 
 Start by [reading this chapter](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration).
 
@@ -74,3 +74,6 @@ Video: [Pixel/mm Calibration](https://youtu.be/CSnczX6VJ7M?si=54Txm9qpi33F5ycG&t
 
 ### Fiducial Machine Vision Calibration
 Video: [Fiducial Machine Vision Calibration](https://youtu.be/CSnczX6VJ7M?si=aN-fLlxJ9zrxnmf6&t=1209)
+
+
+
