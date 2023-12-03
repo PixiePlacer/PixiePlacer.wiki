@@ -5,7 +5,7 @@
 - Machine X-Y Travel Distance: 655x520mm
 - Z-Axis max. travel distance: 100mm
 - Motor Controller: SKR 1.4 Turbo from BigTreeTech running Marlin
-- Two pick up nozzles (Yuki Nozzles)
+- Two pick up nozzles (Juki Nozzles)
 - Space for about 20 pcs 8mm “Automagic PixieFeeders” on the left side and another 20pcs on the right side
 - Beam splitter lighting for the down-facing-camera
 - Cone shaped lighting for the up-facing-camera
