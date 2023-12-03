@@ -4,7 +4,7 @@
 
 ***
 
-I would recommend **purchasing** all the components at least **five weeks before starting the assembly**. Most of the parts can be bought from known websites like ebay or amazon. But you can **save** some **money** when you **buy directly from China**. I would recommend aliexpress and robotdigg. I haven’t had any issues with the parts, but you have to be aware that there is no real return policy and the shipping might take several weeks. Most of the parts are available on amazon or ebay within three days, but there are some parts that are hard to get, when they are not ordered from China, which are the following: Nema 8 Hollow Steppers, USB camera with 6mm lens, Yuki Nozzle and Nozzle Adapter to Motor.
+I would recommend **purchasing** all the components at least **five weeks before starting the assembly**. Most of the parts can be bought from known websites like ebay or amazon. But you can **save** some **money** when you **buy directly from China**. I would recommend aliexpress and robotdigg. I haven’t had any issues with the parts, but you have to be aware that there is no real return policy and the shipping might take several weeks. Most of the parts are available on amazon or ebay within three days, but there are some parts that are hard to get, when they are not ordered from China, which are the following: Nema 8 Hollow Steppers, USB camera with 6mm lens, Juki Nozzle and Nozzle Adapter to Motor.
 
 # Custom Parts
 ## 3D Printed Parts
