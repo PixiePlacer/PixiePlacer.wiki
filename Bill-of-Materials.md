@@ -37,7 +37,7 @@ I would suggest using a **designated PC** or Laptop for the machine. It does not
 **Don’t use a USB Hub!** If you don’t have to, don’t use a USB Hub. This will only lead to problems down the road like losing connection during a job or cameras that can’t be accessed by OpenPnP. A major advantage of a pc it  it has plenty of usb ports. The machine uses up at least four ports (two cameras and the motion controller). The Keyboard, Mouse, USB Flash Drive and a Feeder Controller might take up more ports.
 
 ## Camera
-I am using two cheap 720MP USB Cameras with a 6mm lens. These cameras are widely available, but getting them with a 6mm lens is tricky when they are not purchased directly in China. A 6mm lens was the widely suggested lens type for the camera by the OpenPnP community and I have not had any problems with it. Inorder to find the Camera just type in MLP USB 720MP Camera and you will find it right away. I would also recommend to shield the cable, since I sometimes had some problems of the Camera just freezing mid job.
+I am using two cheap 720MP USB Cameras with a 6mm lens. These cameras are widely available, but getting them with a 6mm lens is tricky when they are not purchased directly in China. A 6mm lens was the widely suggested lens type for the camera by the OpenPnP community and I have not had any problems with it. Inorder to find the Camera just type in ELP USB 720MP Camera and you will find it right away. I would also recommend to shield the cable, since I sometimes had some problems of the Camera just freezing mid job.
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20%28BOM%29/Parts/4.%20Z-Axis/USB_Camera.png)
 
