@@ -40,7 +40,7 @@ See picture down below for the setup of the Jumper Pins on the Motion Contoller 
 
 
 # Sensorless Homing
-I am using Sensorless Homing for the X- and Y-Axis. The Motor Driver TMC5160 supports this feature. The machine bumps into the sides of the machine and the Motor Driver can sens this. No additional limit switches are needed. The Threshhold for the Bump Sensitivity is set up with the follwing commmand [M914 - TMC Bump Sensitivity](https://marlinfw.org/docs/gcode/M914.html). The Homing of the X- and Y-Axis does not have to be precise since a [Homing Fiducial](https://github.com/openpnp/openpnp/wiki/Visual-Homing) is used, which is much more precise and calibrates the machine at every start.
+I am using Sensorless Homing for the X- and Y-Axis. The Motor Driver TMC5160 supports this feature. The machine bumps into the sides of the machine and the Motor Driver can sens this. No additional limit switches are needed. The Threshhold for the Bump Sensitivity is set up with the follwing commmand [M914 - TMC Bump Sensitivity](https://marlinfw.org/docs/gcode/M914.html). The Homing of the X- and Y-Axis does not have to be precise since a [Homing Fiducial](https://github.com/openpnp/openpnp/wiki/Visual-Homing) is used, which is much more precise and calibrates the machine at every start. Great [video](https://youtu.be/CSnczX6VJ7M?si=CUvoK4mMkzg4PsCA&t=552) for the Sensorless Homing Setup.
 
 
 
