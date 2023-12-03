@@ -22,11 +22,6 @@ Job Processors
 Vision: Vision Pipelines
 
 
-
-Basic Aufbau OpenPnP
-Homing
-The machine must be at the last step at ooo
-
 # Nozzle Offset Calibration
 The nozzle offset calibration tool by OpenPnP is great. I would recommend using Blue Tack (patafix) stuck to the machine bed inorder to make a small mark with the nozzle and then move the camera to the mark to determine the nozzle offset. This is the easiest way I found to do this.
 
