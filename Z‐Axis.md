@@ -21,18 +21,18 @@ The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis 
  3. Mount the Motor to the `Mounting Plate`with M3 screws.
  4. Mount the `Bottom Stop` with M3 screws and loop the belt around the idler and secure it with a M5 screw.
  5. Push the two `Belt_Clamps`onto the Belt.
- 6. Mount the `Head Mounts`to the Linear Rails and attach the two Rotation Motors with M2 screws. 
+ 6. Mount the `Head Mounts`to the Linear Rails and attach the two Rotation Motors with M2 screws.
  7. Mount the `Limit_Switch_Mount` with M3 screws and screw on the Limit switch.
  8. Mount the `Mounting Plate` and `Back Plate`to the Linear Rail with M3 screws
- 9. Screw on the Support Bracket to the secound Linar Rail and the `Mounting Plate`
- 10.  Drop M3 square Nuts into the `Top Cable Chain Mount` and attatch it ti the `Mounting Plate`with M3 scews
+ 9. Screw on the Support Bracket to the second Linear Rail and the `Mounting Plate`
+ 10.  Drop M3 square Nuts into the `Top Cable Chain Mount` and attach it to the `Mounting Plate`with M3 screws
  11. Attach the Cable Chain with M4 screws and nuts to the `Top Cable Chain Mount`
- 12. Screw the Vacuum Sensors to the `Top Cable Chain Mount` and plug in the Pneuamtic lines from the Nozzles
- 13. Attach the X-Axis Belt with Zip Ties tot the `Mounting Plate`and tention the X-Axis
+ 12. Screw the Vacuum Sensors to the `Top Cable Chain Mount` and plug in the Pneumatic lines from the Nozzles
+ 13. Attach the X-Axis Belt with Zip Ties to the `Mounting Plate`and tension the X-Axis
  
  
  ## Down Facing Camera
- Sperate Scection [Here](https://github.com/PixiePlacer/PixiePlacer/wiki/Down-Facing-Camera) 
+ Separate Section [Here](https://github.com/PixiePlacer/PixiePlacer/wiki/Down-Facing-Camera)
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/9.JPEG)
 
@@ -40,3 +40,6 @@ The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis 
 Well done! The **Z-Axis** is now **complete**!
 
 > [:arrow_right: Home](https://github.com/PixiePlacer/PixiePlacer/wiki)
+
+
+
