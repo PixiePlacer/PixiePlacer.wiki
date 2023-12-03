@@ -1,27 +1,45 @@
 
+# How do I start setting up my machine?
+First make yourself firmiliar with OpenPnP by reading through [this](https://github.com/openpnp/openpnp/wiki/Quick-Start) document and watching [this video](https://www.youtube.com/watch?v=Z-IPA3rhdks) by Opulo.
+
+It is important that before starting to set up openpnp that your machine can move with just G-Code Commands. To make it simpler to understand: OpenPnP is a software that sends G-Code Commands to your Motion Controller and combines them with the Input of the Camera. Therefore it is important that your machine can already move, home and acutate the Lights, LEDs and Valves just by sending G-Code Commands. **Only if this is given I would recommend to move to the OpenPnP Setup.**
+
 # Machine Setup
-This is the menu tap. I spent about 10 days at understanding and modifying all the parameters in order to function as i wanted.
+At the Menu Tab `Machine Setup` I probalby spent about 5 days at understanding and modifying all the parameters in order to function as I wanted. That's why I want to make it easier for you to understand :)
 
-- Reference Machine
-- Axes
-- Signalers
-- Feeders
-- Heads
-Your Toolhead - Basically everything that you move with the machine
-ReferenceHead H1 (we only have one moving head)
-Nozzles (Head 1 and 2)
-Cameras (Top down camera)
-Actuators
-Nozzle Tips
-Cameras
-Up Facing Camera
-Actuators
-Drivers
+Start by [reading this chapter](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration).
+
+**[This is the best video inorder to understand how to set up OpenPnP](https://www.youtube.com/watch?v=CSnczX6VJ7M)!!! Thank you [Stephen Hawes](https://www.youtube.com/@stephen_hawes) for all the work that you have put into this video!**. This is also a [great video](https://www.youtube.com/watch?v=vuFalyzcCZA)!
+
+[GcodeDriver](https://github.com/openpnp/openpnp/wiki/GcodeDriver)
 This is where all the communication to the main controller and feeder controller is set up
-Job Processors
-Vision: Vision Pipelines
+
+[Axis Setup](https://github.com/openpnp/openpnp/wiki/Machine-Axes)
+
+[Nozzle Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Nozzle-Setup)
+
+[Actuators Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Actuators)
+
+[Vacuum Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Vacuum-Setup)
+
+[Top Down Camera Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Top-Camera-Setup)
+
+[Camera Lighting Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Camera-Lighting)
+
+[Bottom Up Camera Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Bottom-Camera-Setup)
+
+[Computer Vision](https://github.com/openpnp/openpnp/wiki/Computer-Vision)
+
+[Bottom Vision](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Bottom-Vision)
+
+[Calibration Computer Vision](https://www.youtube.com/watch?v=0I7ByPwgO54)
+
+[Nozzle Tip Calibration](https://www.youtube.com/watch?v=_thKv08BuuI)
 
 
+[Setup Vacuum Sensing](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Vacuum-Sensing)
+
+Great [Video](https://www.youtube.com/watch?v=BtuajfjTmoc)!
 # Nozzle Offset Calibration
 The nozzle offset calibration tool by OpenPnP is great. I would recommend using Blue Tack (patafix) stuck to the machine bed inorder to make a small mark with the nozzle and then move the camera to the mark to determine the nozzle offset. This is the easiest way I found to do this.
 
