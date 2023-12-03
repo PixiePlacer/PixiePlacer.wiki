@@ -9,7 +9,7 @@ At the Menu Tab `Machine Setup` I probalby spent about 5 days at understanding a
 
 Start by [reading this chapter](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration).
 
-**[This is the best video inorder to understand how to set up OpenPnP](https://www.youtube.com/watch?v=CSnczX6VJ7M)!!! Thank you [Stephen Hawes](https://www.youtube.com/@stephen_hawes) for all the work that you have put into this video!**. This is also a [great video](https://www.youtube.com/watch?v=vuFalyzcCZA) more detailed video!
+**[This is the best video inorder to understand how to set up OpenPnP](https://www.youtube.com/watch?v=CSnczX6VJ7M)!!! Thank you [Stephen Hawes](https://www.youtube.com/@stephen_hawes) for all the work that you have put into this video!**. This is also a [great more detailed video](https://www.youtube.com/watch?v=vuFalyzcCZA)!
 
 ## Connect OpenPnP to your machine
 Article: [GcodeDriver](https://github.com/openpnp/openpnp/wiki/GcodeDriver)
