@@ -1,6 +1,6 @@
 
 # Machine Setup
-This is the menu tap i spent about 10 days at understanding and modifying all the parameters inorder to function as i wanted.
+This is the menu tap. I spent about 10 days at understanding and modifying all the parameters in order to function as i wanted.
 
 - Reference Machine
 - Axes
@@ -24,4 +24,7 @@ Vision: Vision Pipelines
 
 # Nozzle Offset Calibration
 The nozzle offset calibration tool by OpenPnP is great. I would recommend using Blue Tack (patafix) stuck to the machine bed inorder to make a small mark with the nozzle and then move the camera to the mark to determine the nozzle offset. This is the easiest way I found to do this.
+
+
+
 
