@@ -12,8 +12,11 @@ Start by [reading this chapter](https://github.com/openpnp/openpnp/wiki/Setup-an
 **[This is the best video inorder to understand how to set up OpenPnP](https://www.youtube.com/watch?v=CSnczX6VJ7M)!!! Thank you [Stephen Hawes](https://www.youtube.com/@stephen_hawes) for all the work that you have put into this video!**. This is also a [great more detailed video](https://www.youtube.com/watch?v=vuFalyzcCZA)!
 
 ## Connect OpenPnP to your machine
+
 Article: [GcodeDriver](https://github.com/openpnp/openpnp/wiki/GcodeDriver)
+
 Video: [Link](https://youtu.be/CSnczX6VJ7M?si=gnVSPTxn2XnEeBnW&t=102)
+
 This is where all the communication to the main controller and feeder controller is set up.
 ## Axes Setup
 Follow this Article: [Axis Setup](https://github.com/openpnp/openpnp/wiki/Machine-Axes)
