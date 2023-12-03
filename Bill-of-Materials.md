@@ -83,7 +83,7 @@ A flyback diode (Vishay BYV27-200-TAP) should be connected to the leads of the m
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20%28BOM%29/Parts/6.%20Electronics/Vacuum_Pump.png)
 
 ## Vacuum Sensor
-The Vacuum Sensor allows you to check if the Nozzle picked up the part correctly. I used a NPN Vacuum Sensor. The Partnumber is: NC3RR-96FJ4-KP6JP-MGM8W-VH66Y
+The Vacuum Sensor allows you to check if the Nozzle picked up the part correctly. I used a NPN Vacuum Sensor. The Partnumber is: 
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20%28BOM%29/Parts/4.%20Z-Axis/Vacuum_Sensor.png)
 
