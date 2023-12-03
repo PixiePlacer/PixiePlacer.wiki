@@ -3,23 +3,25 @@ Therefore I would recommend downloading the free software called VSCode inorder 
 
 It is VERY important to save the Marlin file on your pc in a directory not in too many folders. What I mean with this is that marlin returns an error when the file is saved in a folder with **special characters** and in order to avoid this mistake I would recommend saving the folder in the Default “Documents" Folder on Windows just to avoid this mistake. It took me many hours to find this mistake, because I kept getting a compiling error.
 
-After having opened the marlin folder in VSCode all the changes done will be in the _Config.h_ and _Adv_Config.h_ file. A small blue arrow at the bottom of the screen is for compiling the code. After having compiled the code, the Hex file is saved to the SCR-PIO folder. The Compiled code is in the .pio folder under builds.
+## Compiling and Flashing Marlin
+After having opened the marlin folder in VSCode all the changes done will be in the `Config.h` and `Adv_Config.h` file. A small blue arrow at the bottom of the screen is for compiling the code. After having compiled the code, the Hex file is saved to the `SCR-PIO` folder. The Compiled code is in the `.pio` folder under builds.
 Inorder to flash a new software to the SKR1.4 TURBO this Hex file has to be copied over to the micro sd card of the motion controller. After resetting the board it will automatically load the new firmware.
-The changes that have to be done for the PixiePlacer are as follows. You might have to adjust them for your individual machine.
+
+The changes that have to be done for the PixiePlacer can be found in the [ChangeLog File](https://github.com/PixiePlacer/PixiePlacer/tree/main/Software/Motion_Controller_Marlin). You might have to adjust them for your individual machine.
  
-All GCode Commands and their explanation can be found on the official marlin website marlinfw.org/docs.
+All GCode Commands and their explanation can be found on the official [marlin website](https://marlinfw.org/meta/gcode/).
  
-After having done all the changes and successfully flashed a new firmware to the motion controller it is time to test the machine. You could use openpnp for the initial testing but I found Pronterface a free software to be quicker and easier. The machine can be jogged around and commands sent to the motion controller in order to verify a functional machine.
+After having done all the changes and successfully flashed a new firmware to the motion controller it is time to test the machine. You could use openpnp for the initial testing but I found [Pronterface](https://www.pronterface.com/) a free software to be quicker and easier. The machine can be jogged around and commands sent to the motion controller in order to verify a functional machine.
 I would recommend Resetting the EPROM (A memory that does not get lost when rebooting the machine) after reflashing a new firmware.
 The most used commands when setting up the machine:
  
-G28:           		 Home all axis
-G92:           		 Set current position
-M119:       		 Check the endstop status
-M500:       		 Save EEPROM settings
-M502:       		 Reset EPROM to Factory settings
-M502:       		 Report EEPROM settings
-G94:           		 Set XYZ Offset
+`G28:           		 Home all axis`
+`G92:           		 Set current position`
+`M119:       		 Check the endstop status`
+`M500:       		 Save EEPROM settings`
+`M502:       		 Reset EPROM to Factory settings`
+`M502:       		 Report EEPROM settings`
+`G94:           		 Set XYZ Offset`
 
 
 
