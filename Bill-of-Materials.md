@@ -41,17 +41,22 @@ I am using two cheap 720MP USB Cameras with a 6mm lens. These cameras are widely
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20%28BOM%29/Parts/4.%20Z-Axis/USB_Camera.png)
 
-## Motor Controller
+## Motion Controller
 I went with the SKR 1.4 Turbo from BigTreeTech, since I was already familiar with this board, because it is widely used in the 3D printing community. I would suggest any SKR board like the 1.3 or the 1.4.. To be honest the Turbo does not affect the performance at all, for what we are using it for. The SKR boards have a great performance to price ratio in my mind and have all the necessary pins to connect all the parts and the ability to connect advanced motor drivers. The SKR board is a 32 Bit board, which is nice. But you don’t have to go with this exact model. The wiring can be done to any 3D printer board and the code can be quickly adjusted. Just make sure the board has enough available pins for all the sensors and actuators you want to control.
+
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20(BOM)/Parts/6.%20Electronics/SKR_Board_1.4_TURBO.png)
 
 ## Motor Driver
 I am using TMC5160 drivers for the X-, Y- and Z-Axis and TMC2208 drivers for the A-, B-Axis. The current of both drivers are adjusted trough the Configuration File in Marlin.
 The TMC5160 can output enough current to run the Motors at max speed and have sensorless homing capabilitys.
 The TMC2208 are quite drivers that deliver 1.4A constant current and 2A peak current.
 
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20(BOM)/Parts/6.%20Electronics/TMC2209.png)
 
 ## Power Supply
 I am using a 24V 10A switching power supply from MeanWell. I decided to run the machine on 24 Volts, since the higher Voltage allows to run the Stepper Motors cooler and faster. At the places were 12V is needes Step-Down-Modules are used.
+
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20(BOM)/Parts/6.%20Electronics/Power_Supply.png)
 
 ## Limit Switch
 I am only using a Limit Switch at the Z-Axis, since the Stepper Motor Drivers have the capability of using Sensorless Homing. The Homing of the X- and Y-Axis does not have to be precise since I am using a Homing Fiducial, which is much more accurate than any Limit Switches. The Homing Fiducial is identified by the top-down-camera and OpenPnP adjusts the Location.
@@ -71,8 +76,12 @@ The stepper motors for the rotation of the nozzle have to have a hollow shaft in
 ## Relay Module
 A 8-Channel relay module controls the output to various different electronic components and is controlled by the motion controller.
 
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20(BOM)/Parts/6.%20Electronics/Relay_Module_8_Channel.png)
+
 ## Step Down Module
 Step down modules are used inorder to step down the 24V to the desired voltage for the various devices. The brightness of the down facing and up facing camera can therefore be adjusted by turning the potentiometer on the step down module in order to get the desired brightness. The left and right nozzle valve can’t be supplied directly with 24V, since they would overheat and therefore the step down module reduces the voltage inorder to prevent overheating of the valves.
+
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20(BOM)/Parts/6.%20Electronics/Step_Down_Buck_Converter.png)
 
 ## Vacuum Pump
 A `VAC_Pump_Switch` is connected in between the supply voltage and the vacuum pump inorder to override and turn the pump off when not in use. The Vacuum Pump is mounted under the machine bed in a sound dampening enclosure inorder to reduce the noise level. A temperature gauge is connected to the motor inorder to display the temperature to the front of the machine. I haven’t had any overheating issues, but I like to monitor the motor temperature. The Vacuum Pump is a 12V Pump.
