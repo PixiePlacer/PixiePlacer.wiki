@@ -18,20 +18,19 @@ I would recommend Resetting the EPROM (A memory that does not get lost when rebo
 All GCode Commands and their explanation can be found on the official [marlin website](https://marlinfw.org/meta/gcode/).
 
 The most used commands when setting up the machine:
- 
-`G28:           		 Home all axis`
 
-`G92:           		 Set current position`
+G28:           		 Home all axis
 
-`M119:       		 Check the endstop status`
+G92:           		 Set current position
 
-`M500:       		 Save EEPROM settings`
+M119:       		 Check the endstop status
 
-`M502:       		 Reset EPROM to Factory settings`
+M500:       		 Save EEPROM settings
 
-`M502:       		 Report EEPROM settings`
+M502:       		 Reset EPROM to Factory settings
 
-`G94:           		 Set XYZ Offset`
+M502:       		 Report EEPROM settings
 
+G94:           		 Set XYZ Offset
 
 
