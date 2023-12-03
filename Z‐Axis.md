@@ -32,9 +32,9 @@ The X-Axis and Y-Axis are mounted and now we can go onto the Z-Axis. The Z-Axis 
  
  
  ## Down Facing Camera
- Separate Section [Here](https://github.com/PixiePlacer/PixiePlacer/wiki/Down-Facing-Camera)
+ Separate Section [Here](https://github.com/PixiePlacer/PixiePlacer/wiki/Down-Facing-Camera) for the Assembly of the Down Facing Camera.
 
-![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/4.%20Z-Axis/Pictures%20and%20Videos/9.JPEG)
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Down-Facing-Camera/Beam-Splitter_Visualisation.jpg)
 
 
 Well done! The **Z-Axis** is now **complete**!
