@@ -30,25 +30,35 @@ Follow this Article: [Nozzle Setup](https://github.com/openpnp/openpnp/wiki/Setu
 
 ### Head Actuators
 Actuators are our Vacuum Solenoid Valves for the L and R Nozzle and our Top Down LED.
+
 Article about Actuators: [Actuators Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Actuators)
+
 Article about Camera Lighting: [Camera Lighting Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Camera-Lighting)
+
 Article: [Vacuum Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Vacuum-Setup)
 
 ## Bottom Up Camera Setup
 
 Article: [Bottom Up Camera Setup](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Bottom-Camera-Setup)
+
 Video: [Bottom Camera Position](https://youtu.be/CSnczX6VJ7M?si=H9OJUZxBq1zk8QzM&t=1797)
+
 Article: [Computer Vision](https://github.com/openpnp/openpnp/wiki/Computer-Vision)
+
 Article: [Bottom Vision](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Bottom-Vision)
+
 Video: [Calibration Computer Vision](https://www.youtube.com/watch?v=0I7ByPwgO54)
+
 Video: [Nozzle Tip Calibration](https://www.youtube.com/watch?v=_thKv08BuuI)
 
 ### Vacuum Sensing
 [Setup Vacuum Sensing](https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_Vacuum-Sensing)
+
 Video: [Vacuum Sensing](https://www.youtube.com/watch?v=BtuajfjTmoc)!
 
 ### Nozzle Offset Calibration
 The nozzle offset calibration tool by OpenPnP is great. I would recommend using Blue Tack (patafix) stuck to the machine bed inorder to make a small mark with the nozzle and then move the camera to the mark to determine the nozzle offset. This is the easiest way I found to do this.
+
 Video: [Nozzle Offset Calibration](https://youtu.be/CSnczX6VJ7M?si=v4U6qtMJGd6TWlN7&t=1599)
 
 ### Sensorless Homing Calibration
