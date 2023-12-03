@@ -1,26 +1,36 @@
+# Downloading Marlin
 The motion controller for the pixie placer runs a software called ["Marlin"](https://github.com/MarlinFirmware). Marlin was actually created to be a 3d printing software, but it can be easily changed in order to use it for a pick and place machine. I would highly recommend for everyone to download the newest malin firmware and do all the changes themselves, since it has to be configured to your individual machine.
 Therefore I would recommend downloading the free software called VSCode inorder to make the changes in the setup file for marlin. After having installed VSCode the extension “PlatformIO” has to be downloaded as well, see [this video](https://www.youtube.com/watch?v=nICJinTdYp8) for an installation guide.
 
 It is VERY important to save the Marlin file on your pc in a directory not in too many folders. What I mean with this is that marlin returns an error when the file is saved in a folder with **special characters** and in order to avoid this mistake I would recommend saving the folder in the Default “Documents" Folder on Windows just to avoid this mistake. It took me many hours to find this mistake, because I kept getting a compiling error.
 
-## Compiling and Flashing Marlin
+# Compiling and Flashing Marlin
 After having opened the marlin folder in VSCode all the changes done will be in the `Config.h` and `Adv_Config.h` file. A small blue arrow at the bottom of the screen is for compiling the code. After having compiled the code, the Hex file is saved to the `SCR-PIO` folder. The Compiled code is in the `.pio` folder under builds.
 Inorder to flash a new software to the SKR1.4 TURBO this Hex file has to be copied over to the micro sd card of the motion controller. After resetting the board it will automatically load the new firmware.
 
+# Marlin Setup
 The changes that have to be done for the PixiePlacer can be found in the [ChangeLog File](https://github.com/PixiePlacer/PixiePlacer/tree/main/Software/Motion_Controller_Marlin). You might have to adjust them for your individual machine.
- 
-All GCode Commands and their explanation can be found on the official [marlin website](https://marlinfw.org/meta/gcode/).
  
 After having done all the changes and successfully flashed a new firmware to the motion controller it is time to test the machine. You could use openpnp for the initial testing but I found [Pronterface](https://www.pronterface.com/) a free software to be quicker and easier. The machine can be jogged around and commands sent to the motion controller in order to verify a functional machine.
 I would recommend Resetting the EPROM (A memory that does not get lost when rebooting the machine) after reflashing a new firmware.
+
+# G-Code Commands
+All GCode Commands and their explanation can be found on the official [marlin website](https://marlinfw.org/meta/gcode/).
+
 The most used commands when setting up the machine:
  
 `G28:           		 Home all axis`
+
 `G92:           		 Set current position`
+
 `M119:       		 Check the endstop status`
+
 `M500:       		 Save EEPROM settings`
+
 `M502:       		 Reset EPROM to Factory settings`
+
 `M502:       		 Report EEPROM settings`
+
 `G94:           		 Set XYZ Offset`
 
 
