@@ -13,6 +13,11 @@ I first wanted to use magnets for holding down the strip feeder, but quickly had
 ## OpenPnP Feeder Setup
 The Article by OpenPnP on how to set up the feeder can be found [here](https://github.com/openpnp/openpnp/wiki/ReferenceStripFeeder) and the corresponding [video](https://www.youtube.com/watch?v=Fs-SwSq5AZw).
 
+
+## 3D Printing
+Print Orientation:
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/6.%20Parametric%20Strip%20Feeder/Parametric_Strip_Feeder_Print-Orientation.png)
+
 ## Parameter Table
 | Parameter | Value | Description |
 |--|--|--|
