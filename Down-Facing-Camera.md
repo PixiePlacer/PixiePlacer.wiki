@@ -5,6 +5,8 @@ A [beam splitter](https://en.wikipedia.org/wiki/Beam_splitter) or also called tw
 
 ![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Down-Facing-Camera/Beam-Splitter_Visualisation.jpg)
 
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Down-Facing-Camera/Beam-Splitter_Side-View.png)
+
 ### Assembly Instructions
 First mount the camera to the 3d printed mount and cut the beam splitter glass to size and clamp it in place. The light reflector can be glued in place and the led power wires routed through the traces in the 3d printed mount. Thermal paste is added to the backside of the led and clapped onto the Z-Axis Mounting Plate by screwing in the M5 bolts. The camera and led wires can be zipped tied to the mount at the provided slots.
 
