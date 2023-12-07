@@ -9,13 +9,17 @@ Download eather the print ready files [here](https://github.com/PixiePlacer/Pixi
 I first wanted to use magnets for holding down the strip feeder, but quickly had to scrap this idea because the small components kept jumping or moving out of the strip, due to the magnetic field.
 
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/6.%20Parametric%20Strip%20Feeder/Parametric_Strip_Feeder_1.png)
+
 ![enter image description here](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/6.%20Parametric%20Strip%20Feeder/Parametric_Strip_Feeder_2.png)
 ## OpenPnP Feeder Setup
+
 The Article by OpenPnP on how to set up the feeder can be found [here](https://github.com/openpnp/openpnp/wiki/ReferenceStripFeeder) and the corresponding [video](https://www.youtube.com/watch?v=Fs-SwSq5AZw).
 
 
 ## 3D Printing
+
 Print Orientation:
+
 ![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/6.%20Parametric%20Strip%20Feeder/Parametric_Strip_Feeder_Print-Orientation.png)
 
 ## Parameter Table
