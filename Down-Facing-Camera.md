@@ -12,5 +12,9 @@ First mount the camera to the 3d printed mount and cut the beam splitter glass t
 
 ![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Hardware/5.%20Accessories/Down-Facing-Camera/Beam_Splitter_2.png)
 
+## 10W LED
+Outline of the LED:
+
+![](https://github.com/PixiePlacer/PixiePlacer/blob/main/Bill%20of%20Materials%20(BOM)/Parts/4.%20Z-Axis/LED_10W_Outline.png)
 
 
