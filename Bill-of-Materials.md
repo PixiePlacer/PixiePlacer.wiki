@@ -1,6 +1,6 @@
 
-# Bill of Materials PixiePlacer Table
-[Bill of Materials PixiePlacer Table](https://docs.google.com/spreadsheets/d/1CWFQ7bArdYDCNkc-MHFDlqN6pdHpugMOtVum4YUrMk8/edit?usp=sharing)
+# [Bill of Materials PixiePlacer Table](https://docs.google.com/spreadsheets/d/1CWFQ7bArdYDCNkc-MHFDlqN6pdHpugMOtVum4YUrMk8/edit?usp=sharing)
+ [Bill of Materials PixiePlacer Table](https://docs.google.com/spreadsheets/d/1CWFQ7bArdYDCNkc-MHFDlqN6pdHpugMOtVum4YUrMk8/edit?usp=sharing)
 
 ***
 
