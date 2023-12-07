@@ -5,8 +5,8 @@ I first wanted to use magnets for this part, but quickly had to scrap this idea 
 
 | Parameter | Value | Description | 
 |--|--|--|
-| Strip_width | 8;12;16;24 mm | Strip width |
-| Strip_hight|  | Default:0,7 (Paper Strip 0,9 ; Plastic Strip 0,3) |
+| Strip_width | 8;12;16;24 mm | Strip width | 
+| Strip_hight| Default:0,7 (Paper Strip 0,9 ; Plastic Strip 0,3) | Strip hight |
 | Tape_Clearence| Default: 0,05mm | Clearence  for  the Tape |
 | Number_Feeders| Default: 4 |Number  of Feeders  |
 | Length_Strips| Default: 100mm |  Strip Length|
