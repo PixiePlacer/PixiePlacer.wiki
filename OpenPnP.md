@@ -77,5 +77,131 @@ Video: [Pixel/mm Calibration](https://youtu.be/CSnczX6VJ7M?si=54Txm9qpi33F5ycG&t
 ### Fiducial Machine Vision Calibration
 Video: [Fiducial Machine Vision Calibration](https://youtu.be/CSnczX6VJ7M?si=aN-fLlxJ9zrxnmf6&t=1209)
 
+# GCode Driver Commands
+**Command Confirm Regrex**
+    
+ `^ok.*`
+
+**Position Report Regex**
+	
+    ^.*X:(?<X>-?\d+\.\d+) Y:(?<Y>-?\d+\.\d+) Z:(?<Z>-?\d+\.\d+).*
+
+**Command Error Regex**
+	
+
+    ^error.*
+	
+**Connect Command**
+	
+
+    G21 ; Set millimeters mode
+    G90 ; Set absolute positioning mode
+    M82 ; Set absolute mode for extruder
+    M42 I M1 P0205 S0; VAC Pump off
+    M42 I M1 P0126 S0; LED Top on
+    M42 I M1 P0010 S255; LED Bottom off
+    M42 I M1 P0100 S255; Air Nozzle 1 off
+    M42 I M1 P0125 S255; Air Nozzle 2 off
+
+**Disable Command**
+	
+
+    M84 ; stepper motor off
+    M42 I M1 P0205 S0; VAC off
+    M42 I M1 P0205 S0; VAC Pump off
+    M42 I M1 P0126 S255; LED Top off
+    M42 I M1 P0010 S255; LED Bottom off
+    M42 I M1 P0100 S255; Air Nozzle 1 off
+    M42 I M1 P0125 S255; Air Nozzle 2 off
+	
+**Home Command**
+	
+
+    G28 Z;
+    G28 Z;
+    G0 Z0 F1000;
+    G28 XY
+    G0 X0 Y0 Z0 F10000;
+    T0 S1;
+    G92 E0;
+    T1 S1;
+    G92 E0;
+    M42 I M1 P0205 S0; VAC Pump off
+    M42 I M1 P0126 S0; LED Top on
+    M42 I M1 P0010 S255; LED Bottom off
+    M42 I M1 P0100 S255; Air Nozzle 1 off
+    M42 I M1 P0125 S255; Air Nozzle 2 off
+	
+**Pump On Command**
+
+    M42 I M1 P0205 S255; VAC on
+	
+**Pump Off Command**
+
+    M42 I M1 P0205 S0;
+
+**Get Position Command**
+	
+
+    M114 ; get position
+	
+**Move to Command**
+	
+
+    G0 {X:X%.4f} {Y:Y%.4f} {Z:Z%.4f} {Rotation:E%.4f} F{FeedRate:%.0f
+				
+**Move to Complete Command**
+	
+
+    M400 ; Wait for moves to complete before returning
+	
+	
+## Changes in `machine.xml`
+
+    supporting-pre-move="true" using-letter-variables="false"
+    
+    <pre-move-command><![CDATA[
+    					T0S1
+    					G92E{Coordinate:%.4f}
+    				]]></pre-move-command>
+    
+    <pre-move-command><![CDATA[
+    					T1S1
+    					G92E{Coordinate:%.4f}
+    				]]></pre-move-command>		
+	
+##   VAC PUMP 
+Actuate Boolean Command
+		
+
+    {True:M42 I M1 P0205 S255}{False:M42 I M1 P0205 S0}
+	
+##   H1 N1_Vac
+Actuate Boolean Command
+	
+
+    {True:M42 I M1 P0100 S0}{False:M42 I M1 P0100 S255}
+    M42 I M1 P0205 S255; VAC on
+	
+##   H1 N2_Vac
+Actuate Boolean Command
+	
+
+    {True:M42 I M1 P0125 S0}{False:M42 I M1 P0125 S255}
+    M42 I M1 P0205 S255; VAC on
+	
+##  Down Light
+Actuate Boolean Command
+	
+
+    {True:M42 I M1 P0010 S255}{False:M42 I M1 P0010 S0}
+    {True:M42 I M1 P0126 S0}{False:M42 I M1 P0126 S255}
+
+##   Up Light
+Actuate Boolean Command
+	
+
+    {True:M42 I M1 P0010 S0}{False:M42 I M1 P0010 S255}
+    {True:M42 I M1 P0126 S255}{False:M42 I M1 P0126 S0}
 
 
