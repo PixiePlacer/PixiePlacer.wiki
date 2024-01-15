@@ -19,19 +19,19 @@ All GCode Commands and their explanation can be found on the official [marlin we
 
 The most used commands when setting up the machine:
 
-G28:           		 Home all axis
+`G28:           		 Home all axis`
 
-G92:           		 Set current position
+`G92:           		 Set current position`
 
-M119:       		 Check the endstop status
+`M119:       		 Check the endstop status`
 
-M500:       		 Save EEPROM settings
+`M500:       		 Save EEPROM settings`
 
-M502:       		 Reset EPROM to Factory settings
+`M502:       		 Reset EPROM to Factory settings`
 
-M502:       		 Report EEPROM settings
+`M502:       		 Report EEPROM settings`
 
-G94:           		 Set XYZ Offset
+`G94:           		 Set XYZ Offset`
 
 # Motor Driver Setup
 The Motor Driver have to be set up according to the [ChangeLog File](https://github.com/PixiePlacer/PixiePlacer/tree/main/Software/Motion_Controller_Marlin). I am using TMC5160 Drivers for the X-,Y- and Z-Axis and TMC2208 drivers for the Rotation Axis A and B. When setting up the Motor Drivers I highly reccommend watching [this](https://www.youtube.com/watch?v=dOJbSrWVu_Q) video from Teaching Tech which explanins the setup nicely.
