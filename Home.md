@@ -45,7 +45,7 @@ The name “PixiePlacer” is a mashup from one of my favorite Youtubers [AvE](h
 
 # Electronics
  - [Electronics Diagram](https://github.com/PixiePlacer/PixiePlacer/wiki/Electronics-Diagram)
- - [Pneuamtic Diagram](https://github.com/PixiePlacer/PixiePlacer/wiki/Pneuamtic-Diagram)
+ - [Pneumatic Diagram](https://github.com/PixiePlacer/PixiePlacer/wiki/Pneumatic-Diagram)
 
 # Software
 
