@@ -46,12 +46,10 @@ I am using Sensorless Homing for the X- and Y-Axis. The Motor Driver TMC5160 sup
 # GCode Driver Commands
 **Command Confirm Regrex**
     
-
-> `^ok.*`
+ `^ok.*`
 
 **Position Report Regex**
 	
-
     ^.*X:(?<X>-?\d+\.\d+) Y:(?<Y>-?\d+\.\d+) Z:(?<Z>-?\d+\.\d+).*
 
 **Command Error Regex**
@@ -63,45 +61,44 @@ I am using Sensorless Homing for the X- and Y-Axis. The Motor Driver TMC5160 sup
 	
 
     G21 ; Set millimeters mode
-    	G90 ; Set absolute positioning mode
-    	M82 ; Set absolute mode for extruder
-    	M42 I M1 P0205 S0; VAC Pump off
-    	M42 I M1 P0126 S0; LED Top on
-    	M42 I M1 P0010 S255; LED Bottom off
-    	M42 I M1 P0100 S255; Air Nozzle 1 off
-    	M42 I M1 P0125 S255; Air Nozzle 2 off
+    G90 ; Set absolute positioning mode
+    M82 ; Set absolute mode for extruder
+    M42 I M1 P0205 S0; VAC Pump off
+    M42 I M1 P0126 S0; LED Top on
+    M42 I M1 P0010 S255; LED Bottom off
+    M42 I M1 P0100 S255; Air Nozzle 1 off
+    M42 I M1 P0125 S255; Air Nozzle 2 off
 
 **Disable Command**
 	
 
     M84 ; stepper motor off
-    	M42 I M1 P0205 S0; VAC off
-    	M42 I M1 P0205 S0; VAC Pump off
-    	M42 I M1 P0126 S255; LED Top off
-    	M42 I M1 P0010 S255; LED Bottom off
-    	M42 I M1 P0100 S255; Air Nozzle 1 off
-    	M42 I M1 P0125 S255; Air Nozzle 2 off
+    M42 I M1 P0205 S0; VAC off
+    M42 I M1 P0205 S0; VAC Pump off
+    M42 I M1 P0126 S255; LED Top off
+    M42 I M1 P0010 S255; LED Bottom off
+    M42 I M1 P0100 S255; Air Nozzle 1 off
+    M42 I M1 P0125 S255; Air Nozzle 2 off
 	
 **Home Command**
 	
 
     G28 Z;
-    	G28 Z;
-    	G0 Z0 F1000;
-    	G28 XY
-    	G0 X0 Y0 Z0 F10000;
-    	T0 S1;
-    	G92 E0;
-    	T1 S1;
-    	G92 E0;
-    	M42 I M1 P0205 S0; VAC Pump off
-    	M42 I M1 P0126 S0; LED Top on
-    	M42 I M1 P0010 S255; LED Bottom off
-    	M42 I M1 P0100 S255; Air Nozzle 1 off
-    	M42 I M1 P0125 S255; Air Nozzle 2 off
+    G28 Z;
+    G0 Z0 F1000;
+    G28 XY
+    G0 X0 Y0 Z0 F10000;
+    T0 S1;
+    G92 E0;
+    T1 S1;
+    G92 E0;
+    M42 I M1 P0205 S0; VAC Pump off
+    M42 I M1 P0126 S0; LED Top on
+    M42 I M1 P0010 S255; LED Bottom off
+    M42 I M1 P0100 S255; Air Nozzle 1 off
+    M42 I M1 P0125 S255; Air Nozzle 2 off
 	
 **Pump On Command**
-	
 
     M42 I M1 P0205 S255; VAC on
 	
