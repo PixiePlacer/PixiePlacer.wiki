@@ -148,7 +148,7 @@ Video: [Fiducial Machine Vision Calibration](https://youtu.be/CSnczX6VJ7M?si=aN-
 **Move to Command**
 	
 
-    G0 {X:X%.4f} {Y:Y%.4f} {Z:Z%.4f} {Rotation:E%.4f} F{FeedRate:%.0f
+    G0 {X:X%.4f} {Y:Y%.4f} {Z:Z%.4f} {Rotation:E%.4f} F{FeedRate:%.0f}
 				
 **Move to Complete Command**
 	
